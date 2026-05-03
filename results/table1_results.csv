@@ -1,0 +1,67 @@
+tip_grafa,n,avg_approx,avg_optimal,avg_ratio,max_ratio
+Naključni cactus,5,6.00,3.20,1.867,2.000
+Naključni cactus,8,6.80,3.80,1.800,2.000
+Naključni cactus,10,8.40,4.20,2.000,2.000
+Naključni cactus,12,8.40,4.60,1.840,2.000
+Naključni cactus,15,10.00,5.20,1.920,2.000
+Naključni cactus,18,10.80,5.80,1.867,2.000
+Naključni cactus,20,11.60,6.00,1.933,2.000
+Naključni cactus,25,10.80,N/A,N/A,N/A
+Naključni cactus,50,15.20,N/A,N/A,N/A
+Naključni cactus,75,16.00,N/A,N/A,N/A
+Naključni cactus,100,17.20,N/A,N/A,N/A
+Naključni cactus,125,18.40,N/A,N/A,N/A
+Naključni cactus,150,20.00,N/A,N/A,N/A
+Naključni cactus,175,19.60,N/A,N/A,N/A
+Naključni cactus,200,20.40,N/A,N/A,N/A
+Naključni cactus,250,23.20,N/A,N/A,N/A
+Naključni cactus,300,24.80,N/A,N/A,N/A
+Naključni cactus,350,24.40,N/A,N/A,N/A
+Naključni cactus,400,26.80,N/A,N/A,N/A
+Naključni cactus,450,26.00,N/A,N/A,N/A
+Naključni cactus,500,28.40,N/A,N/A,N/A
+Snowflake,9,8.00,4.00,2.000,2.000
+Snowflake,13,10.00,5.00,2.000,2.000
+Snowflake,17,12.00,6.00,2.000,2.000
+Snowflake,21,14.00,N/A,N/A,N/A
+Snowflake,25,16.00,N/A,N/A,N/A
+Snowflake,29,18.00,N/A,N/A,N/A
+Snowflake,33,20.00,N/A,N/A,N/A
+Snowflake,41,24.00,N/A,N/A,N/A
+Snowflake,61,34.00,N/A,N/A,N/A
+Snowflake,81,44.00,N/A,N/A,N/A
+Snowflake,121,64.00,N/A,N/A,N/A
+Snowflake,201,104.00,N/A,N/A,N/A
+Uniciklični,5,5.20,3.00,1.733,2.000
+Uniciklični,8,9.60,5.00,1.920,2.000
+Uniciklični,10,9.20,4.80,1.900,2.000
+Uniciklični,12,10.80,5.60,1.920,2.000
+Uniciklični,15,11.60,6.00,1.920,2.000
+Uniciklični,18,13.60,6.80,2.000,2.000
+Uniciklični,20,16.00,8.40,1.898,2.000
+Uniciklični,25,17.20,N/A,N/A,N/A
+Uniciklični,50,27.20,N/A,N/A,N/A
+Uniciklični,75,36.00,N/A,N/A,N/A
+Uniciklični,100,46.00,N/A,N/A,N/A
+Uniciklični,125,54.00,N/A,N/A,N/A
+Uniciklični,150,46.80,N/A,N/A,N/A
+Uniciklični,175,54.00,N/A,N/A,N/A
+Uniciklični,200,54.80,N/A,N/A,N/A
+Uniciklični,250,55.20,N/A,N/A,N/A
+Uniciklični,300,74.40,N/A,N/A,N/A
+Uniciklični,350,83.20,N/A,N/A,N/A
+Uniciklični,400,87.20,N/A,N/A,N/A
+Uniciklični,450,74.40,N/A,N/A,N/A
+Uniciklični,500,97.20,N/A,N/A,N/A
+Veriga obročev,7,6.00,3.00,2.000,2.000
+Veriga obročev,10,8.00,4.00,2.000,2.000
+Veriga obročev,13,10.00,5.00,2.000,2.000
+Veriga obročev,16,12.00,6.00,2.000,2.000
+Veriga obročev,19,14.00,7.00,2.000,2.000
+Veriga obročev,22,16.00,N/A,N/A,N/A
+Veriga obročev,25,18.00,N/A,N/A,N/A
+Veriga obročev,31,22.00,N/A,N/A,N/A
+Veriga obročev,46,32.00,N/A,N/A,N/A
+Veriga obročev,61,42.00,N/A,N/A,N/A
+Veriga obročev,91,62.00,N/A,N/A,N/A
+Veriga obročev,151,102.00,N/A,N/A,N/A
